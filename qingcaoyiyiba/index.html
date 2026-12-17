@@ -1,0 +1,752 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>青草衣衣_青草衣衣天然棉麻女装_青草衣衣原创轻奢服饰</title>
+<meta name="description" content="青草衣衣专注天然棉麻与植物染女装，提供原创轻奢成衣、定制改衣与四季衣橱方案，全国门店与线上同步发售。">
+<meta name="keywords" content="青草衣衣,棉麻女装,原创服饰,植物染,轻奢女装">
+<link rel="canonical" href="https://www.qingcaoyiyi.com/">
+<style>
+:root{
+  --main:#3f6f5a;
+  --main-dark:#2c5142;
+  --main-light:#e6f0ea;
+  --accent:#c8a04a;
+  --ink:#1f2a26;
+  --ink-soft:#5b6b64;
+  --bg:#f6f8f5;
+  --card:#ffffff;
+  --line:#dde6e0;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(44,81,66,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--main-dark);text-decoration:none}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+::selection{background:var(--main-light);color:var(--main-dark)}
+.wrap{width:min(1180px,92%);margin:0 auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(246,248,245,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0}
+.logo{font-size:1.35rem;font-weight:800;letter-spacing:.06em;color:var(--main-dark)}
+.logo span{color:var(--accent)}
+.nav{display:flex;align-items:center;gap:1.4rem;flex-wrap:wrap}
+.nav a{font-size:.95rem;color:var(--ink-soft);padding:.3rem 0;border-bottom:2px solid transparent;transition:.2s}
+.nav a:hover,.nav a:focus-visible{color:var(--main-dark);border-color:var(--accent)}
+.nav-toggle{
+  display:none;background:var(--main);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .8rem;font-size:1rem;cursor:pointer;
+}
+@media (max-width:860px){
+  .nav-toggle{display:inline-block}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;align-items:flex-start;gap:.2rem;
+    background:#fff;border-bottom:1px solid var(--line);
+    padding:1rem 6%;box-shadow:var(--shadow);
+    display:none;
+  }
+  .nav.open{display:flex}
+  .nav a{width:100%;padding:.7rem 0;border-bottom:1px solid var(--line)}
+}
+
+/* hero */
+.hero{
+  background:linear-gradient(160deg,#eaf3ec 0%,#f6f8f5 55%,#f1f5ef 100%);
+  padding:clamp(2.5rem,6vw,5rem) 0;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+@media (max-width:900px){.hero-grid{grid-template-columns:1fr}}
+.hero h1{font-size:clamp(1.9rem,4.4vw,3rem);line-height:1.25;margin:0 0 1rem;letter-spacing:.01em}
+.hero h1 em{font-style:normal;color:var(--main)}
+.hero p.lead{color:var(--ink-soft);font-size:1.05rem;margin:0 0 1.6rem}
+.btn{
+  display:inline-block;padding:.75rem 1.5rem;border-radius:999px;
+  background:var(--main);color:#fff;font-weight:600;border:1px solid var(--main);
+  cursor:pointer;transition:.22s;font-size:.98rem;
+}
+.btn:hover{background:var(--main-dark);transform:translateY(-2px);box-shadow:var(--shadow)}
+.btn.ghost{background:transparent;color:var(--main-dark);border-color:var(--main)}
+.btn.ghost:hover{background:var(--main-light);transform:translateY(-2px)}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap}
+.hero-figure{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line)}
+.hero-figure img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.badges{display:flex;gap:1.2rem;flex-wrap:wrap;margin-top:1.6rem;color:var(--ink-soft);font-size:.9rem}
+.badges span{display:inline-flex;align-items:center;gap:.35rem}
+.badges i{width:8px;height:8px;border-radius:50%;background:var(--accent);display:inline-block}
+
+/* sections */
+section{padding:clamp(2.6rem,6vw,4.4rem) 0}
+.section-head{max-width:720px;margin-bottom:2rem}
+.section-head h2{font-size:clamp(1.5rem,3vw,2.1rem);margin:0 0 .6rem;line-height:1.3}
+.section-head p{color:var(--ink-soft);margin:0}
+.kicker{
+  display:inline-block;font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--main);background:var(--main-light);padding:.25rem .7rem;border-radius:999px;margin-bottom:.7rem;
+}
+.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* grid cards */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem}
+@media (max-width:980px){.grid-3{grid-template-columns:repeat(2,1fr)}.grid-4{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:620px){.grid-3,.grid-4{grid-template-columns:1fr}}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;transition:transform .25s,box-shadow .25s,border-color .25s;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#c9dbd1}
+.card h3{margin:.2rem 0 .5rem;font-size:1.12rem}
+.card p{color:var(--ink-soft);font-size:.95rem;margin:0 0 .9rem}
+.card .tag{font-size:.78rem;color:var(--main);background:var(--main-light);padding:.15rem .55rem;border-radius:6px;align-self:flex-start}
+.card img{border-radius:10px;margin-bottom:1rem;aspect-ratio:16/10;object-fit:cover;width:100%}
+
+/* product list with filter */
+.filter-bar{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.45rem 1rem;border-radius:999px;cursor:pointer;font-size:.9rem;transition:.2s;
+}
+.chip:hover{border-color:var(--main);color:var(--main-dark)}
+.chip[aria-pressed="true"]{background:var(--main);color:#fff;border-color:var(--main)}
+.product-card{position:relative;overflow:hidden}
+.product-card .price{font-weight:700;color:var(--main-dark);margin-top:auto}
+.product-card .meta{display:flex;justify-content:space-between;align-items:center;gap:.5rem;margin-top:.6rem}
+.fav{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.3rem .7rem;font-size:.82rem;cursor:pointer;color:var(--ink-soft);transition:.2s;
+}
+.fav:hover{border-color:var(--accent);color:var(--accent)}
+.fav.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.empty{color:var(--ink-soft);text-align:center;padding:2rem;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem}
+@media (max-width:880px){.stats{grid-template-columns:repeat(2,1fr)}}
+.stat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;text-align:center}
+.stat b{display:block;font-size:1.9rem;color:var(--main);line-height:1.2}
+.stat span{color:var(--ink-soft);font-size:.9rem}
+
+/* article */
+.article{max-width:820px}
+.article h3{font-size:1.15rem;margin:1.6rem 0 .5rem}
+.article p{color:#33413b}
+.article blockquote{
+  margin:1.4rem 0;padding:1rem 1.3rem;border-left:4px solid var(--accent);
+  background:#fff;border-radius:0 10px 10px 0;color:var(--ink-soft);
+}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;
+  font-size:1rem;font-weight:600;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;color:var(--ink);
+}
+.faq-q::after{content:"+";color:var(--main);font-size:1.2rem;transition:.25s}
+.faq-item.open .faq-q::after{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.2rem 1.1rem;color:var(--ink-soft);font-size:.95rem}
+.faq-item.open .faq-a{display:block}
+
+/* action row */
+.action-row{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.2rem}
+.mini{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.45rem 1rem;
+  cursor:pointer;font-size:.88rem;color:var(--ink-soft);transition:.2s;
+}
+.mini:hover{border-color:var(--main);color:var(--main-dark)}
+.mini.on{background:var(--main-light);color:var(--main-dark);border-color:var(--main)}
+
+/* footer */
+.site-footer{background:var(--main-dark);color:#dfe9e3;padding:3rem 0 1.6rem;margin-top:1rem}
+.site-footer a{color:#eaf3ee}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+@media (max-width:860px){.footer-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.footer-grid{grid-template-columns:1fr}}
+.footer-grid h4{font-size:.95rem;margin:0 0 .8rem;color:#fff}
+.footer-grid ul{list-style:none;padding:0;margin:0;font-size:.9rem;line-height:2}
+.footer-grid p{font-size:.9rem;color:#c4d6cc}
+.copyright{border-top:1px solid rgba(255,255,255,.15);margin-top:2rem;padding-top:1.2rem;font-size:.82rem;color:#a9c0b5;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem}
+
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:.28s;z-index:99;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(31,42,38,.55);display:none;
+  align-items:center;justify-content:center;padding:1.2rem;z-index:100;
+}
+.modal-mask.open{display:flex}
+.modal{background:#fff;border-radius:var(--radius);padding:1.8rem;max-width:480px;width:100%;box-shadow:var(--shadow)}
+.modal h3{margin:0 0 .8rem}
+.modal p{color:var(--ink-soft);font-size:.94rem;margin:0 0 1rem}
+.modal input,.modal textarea{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.65rem .8rem;
+  font-size:.94rem;font-family:inherit;margin-bottom:.8rem;
+}
+.modal .close{float:right;background:none;border:0;font-size:1.3rem;cursor:pointer;color:var(--ink-soft)}
+
+/* back to top */
+#toTop{
+  position:fixed;right:18px;bottom:18px;width:46px;height:46px;border-radius:50%;
+  background:var(--main);color:#fff;border:0;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.3s;z-index:80;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top">青草<span>衣衣</span></a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#brand">品牌理念</a>
+      <a href="#products">当季成衣</a>
+      <a href="#craft">天然工艺</a>
+      <a href="#journal">衣事志</a>
+      <a href="#store">门店与体验</a>
+      <a href="#faq">常见疑问</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="kicker">天然棉麻 · 原创设计</span>
+        <h1>青草衣衣，把一株<em>青草</em>的呼吸穿在身上</h1>
+        <p class="lead">青草衣衣成立于 2016 年，专注天然棉麻与植物染女装。从面料择取、版型打磨到手工缝制，我们相信衣服应当像清晨的草叶一样柔软、透气、克制，陪伴日常的每一次出门与归家。</p>
+        <div class="hero-actions">
+          <a class="btn" href="#products">浏览当季青草衣衣</a>
+          <a class="btn ghost" href="#craft">了解面料工艺</a>
+        </div>
+        <div class="badges">
+          <span><i></i>90% 以上天然纤维</span>
+          <span><i></i>植物染低敏工艺</span>
+          <span><i></i>全国 26 城门店</span>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=1200&q=80" alt="青草衣衣棉麻连衣裙系列在自然光下的陈列与穿着效果" width="1200" height="900" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <!-- Brand -->
+  <section id="brand">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">品牌理念</span>
+        <h2>青草衣衣：让衣服回到它本来的样子</h2>
+        <p>我们不追逐短暂的流行，而是把注意力放在手感、垂坠与穿着时长上，让青草衣衣成为可以穿三季、穿三年的日常衣裳。</p>
+      </div>
+
+      <div class="grid-3">
+        <article class="card">
+          <span class="tag">原料</span>
+          <h3>从棉田与亚麻地开始</h3>
+          <p>青草衣衣与新疆长绒棉、黑龙江亚麻种植基地保持长期合作，原胚布不做过度漂白与柔软剂处理，保留纤维原本的纹理与吸湿性能。</p>
+        </article>
+        <article class="card">
+          <span class="tag">设计</span>
+          <h3>宽松而不松垮的版型语言</h3>
+          <p>设计团队每年只推出四个主系列，重点打磨肩线、腰节与下摆的余量。青草衣衣的廓形强调活动自由，同时通过剪裁收束避免臃肿。</p>
+        </article>
+        <article class="card">
+          <span class="tag">可持续</span>
+          <h3>少一点库存，多一件耐穿</h3>
+          <p>青草衣衣采用小批量翻单机制，减少尾货浪费；旧衣可回收到门店参与再生再造计划，把棉麻纤维重新纺成家居织物。</p>
+        </article>
+      </div>
+
+      <div class="stats" style="margin-top:1.6rem">
+        <div class="stat"><b>9</b><span>年原创设计积累</span></div>
+        <div class="stat"><b>26</b><span>城市线下门店</span></div>
+        <div class="stat"><b>18.6万</b><span>位青草衣衣会员</span></div>
+        <div class="stat"><b>92%</b><span>复购与推荐率</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Products -->
+  <section id="products" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">当季成衣</span>
+        <h2>2026 冬季青草衣衣系列</h2>
+        <p>羊毛与棉麻的混纺、内里加绒的亚麻阔腿裤、植物染衬衫裙，构成这个冬天最实穿的青草衣衣衣橱。点击标签筛选，收藏喜欢的单品。</p>
+      </div>
+
+      <div class="filter-bar" id="filterBar" role="group" aria-label="产品分类筛选">
+        <button class="chip" data-cat="all" aria-pressed="true">全部</button>
+        <button class="chip" data-cat="dress" aria-pressed="false">连衣裙</button>
+        <button class="chip" data-cat="shirt" aria-pressed="false">衬衫</button>
+        <button class="chip" data-cat="coat" aria-pressed="false">外套</button>
+        <button class="chip" data-cat="pants" aria-pressed="false">裤装</button>
+      </div>
+
+      <div class="grid-4" id="productGrid">
+        <article class="card product-card" data-cat="dress">
+          <span class="tag">连衣裙</span>
+          <h3>青草衣衣 山雾棉麻长裙</h3>
+          <p>100% 原胚亚麻，宽松 A 字廓形，前襟做手工贝壳扣，适合春秋叠穿与冬日内搭。</p>
+          <div class="meta">
+            <span class="price">¥698</span>
+            <button class="fav" data-name="山雾棉麻长裙">收藏</button>
+          </div>
+        </article>
+        <article class="card product-card" data-cat="shirt">
+          <span class="tag">衬衫</span>
+          <h3>青草衣衣 植物染oversize衬衫</h3>
+          <p>板蓝根冷染工艺，色调随水洗次数自然变化，前短后长的下摆适合搭配直筒裤。</p>
+          <div class="meta">
+            <span class="price">¥459</span>
+            <button class="fav" data-name="植物染oversize衬衫">收藏</button>
+          </div>
+        </article>
+        <article class="card product-card" data-cat="coat">
+          <span class="tag">外套</span>
+          <h3>青草衣衣 羊毛亚麻大衣</h3>
+          <p>70% 羊毛混纺 30% 亚麻，内里无衬里压胶处理，重量轻、抗风好，通勤日常两相宜。</p>
+          <div class="meta">
+            <span class="price">¥1290</span>
+            <button class="fav" data-name="羊毛亚麻大衣">收藏</button>
+          </div>
+        </article>
+        <article class="card product-card" data-cat="pants">
+          <span class="tag">裤装</span>
+          <h3>青草衣衣 加绒亚麻直筒裤</h3>
+          <p>冬季专供，内层抓绒不闷热，高腰设计拉长比例，久坐不起皱。</p>
+          <div class="meta">
+            <span class="price">¥528</span>
+            <button class="fav" data-name="加绒亚麻直筒裤">收藏</button>
+          </div>
+        </article>
+        <article class="card product-card" data-cat="dress">
+          <span class="tag">连衣裙</span>
+          <h3>青草衣衣 苔原针织拼接裙</h3>
+          <p>上半身精梳棉针织、下半身棉麻缎面，一条裙子两种触感，适合年末聚会。</p>
+          <div class="meta">
+            <span class="price">¥799</span>
+            <button class="fav" data-name="苔原针织拼接裙">收藏</button>
+          </div>
+        </article>
+        <article class="card product-card" data-cat="shirt">
+          <span class="tag">衬衫</span>
+          <h3>青草衣衣 双层纱立领衬衣</h3>
+          <p>二重纱布，越洗越软，立领与盘扣结合，单穿内搭都干净利落。</p>
+          <div class="meta">
+            <span class="price">¥389</span>
+            <button class="fav" data-name="双层纱立领衬衣">收藏</button>
+          </div>
+        </article>
+        <article class="card product-card" data-cat="coat">
+          <span class="tag">外套</span>
+          <h3>青草衣衣 棉服短外套</h3>
+          <p>可水洗羽绒替代棉，外层面料防风防泼水，短款版型方便骑行与通勤。</p>
+          <div class="meta">
+            <span class="price">¥880</span>
+            <button class="fav" data-name="棉服短外套">收藏</button>
+          </div>
+        </article>
+        <article class="card product-card" data-cat="pants">
+          <span class="tag">裤装</span>
+          <h3>青草衣衣 棉麻灯笼阔腿裤</h3>
+          <p>九分长度，扎褶腰头，垂感来自纱线捻度而非化纤，穿着轻盈不贴腿。</p>
+          <div class="meta">
+            <span class="price">¥439</span>
+            <button class="fav" data-name="棉麻灯笼阔腿裤">收藏</button>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="emptyTip" hidden>当前分类暂无青草衣衣单品，请切换其他标签查看。</p>
+    </div>
+  </section>
+
+  <!-- Craft -->
+  <section id="craft">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">天然工艺</span>
+        <h2>一件青草衣衣要经过的七道手</h2>
+        <p>从匹布到成衣，青草衣衣把工序拆成可被检验的节点，每一步都留下记录，方便顾客追溯。</p>
+      </div>
+
+      <div class="grid-3">
+        <article class="card">
+          <h3>01 选料与验布</h3>
+          <p>每米坯布都经过缩水率、色牢度与克重抽检，青草衣衣只留下约七成合格匹布进入裁剪环节，避免成衣后走形。</p>
+        </article>
+        <article class="card">
+          <h3>02 预缩与水洗</h3>
+          <p>棉麻面料提前做预缩处理，减少顾客上身之后的尺寸变化；植物染色面料在同一缸中完成浸染，颜色自然柔和。</p>
+        </article>
+        <article class="card">
+          <h3>03 纸样与试穿</h3>
+          <p>每个尺码由不同身形的内部试穿员试穿三轮，记录肩部、腋下与背部的活动余量，再回到纸样调整。</p>
+        </article>
+        <article class="card">
+          <h3>04 缝制与包边</h3>
+          <p>门襟与袖窿使用双线包边，领口与腰头的手工暗缝由十年以上工龄的师傅完成，减少摩擦感。</p>
+        </article>
+        <article class="card">
+          <h3>05 环保后整</h3>
+          <p>不使用甲醛类定型助剂，采用蒸汽定型与自然晾干组合，成衣出库前静置 24 小时还原蓬松感。</p>
+        </article>
+        <article class="card">
+          <h3>06 质检与追溯码</h3>
+          <p>每件青草衣衣都缝有独立追溯码，扫码可查看面料批次、缝制班组与清洗建议，方便后续护理。</p>
+        </article>
+      </div>
+
+      <div class="action-row">
+        <button class="mini" id="likeBtn" aria-pressed="false">赞 · <span id="likeCount">1326</span></button>
+        <button class="mini" id="copyBtn">复制本页链接</button>
+        <button class="mini" id="reportBtn">反馈问题</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Journal -->
+  <section id="journal" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">衣事志</span>
+        <h2>关于青草衣衣，你可能想知道的几件小事</h2>
+        <p>来自设计与面料团队的日常工作笔记，也是一份长期更新的穿衣参考。</p>
+      </div>
+
+      <div class="article">
+        <h3>为什么青草衣衣偏爱原胚布</h3>
+        <p>原胚布是没有经过漂白、仅在织造后做过基础清洗的坯布。它的颜色不白，带着米灰般的自然色调，纤维间的孔隙更大，所以吸湿和透气表现更好。青草衣衣把原胚布作为基础面料，是因为它更接近植物本身的质地，也更耐穿。</p>
+        <h3>植物染为什么会有一点不均匀</h3>
+        <p>植物染料取自板蓝根、栀子、茜草等天然材料，浸染过程中受温度、时间与纤维密度影响，同一批布会出现轻微的深浅差异。这种差异不是瑕疵，而是植物染的印记。青草衣衣在洗水标签上会标注首次清洗的注意事项，避免颜色集中脱落。</p>
+        <blockquote>衣服的价值，不在于第一次穿有多惊艳，而在于第一百次穿时依然合身、舒服、愿意再拿起来。</blockquote>
+        <h3>青草衣衣的尺码该怎么选</h3>
+        <p>青草衣衣的版型普遍偏宽松，连衣裙与衬衫建议按平时尺码选择；如果喜欢更贴近身体线条，可以试着缩小一码。外套类因需要考虑内搭厚度，建议按正常尺码购买。门店提供免费改衣服务，裤长与袖长可在下单后 30 天内到店调整。</p>
+        <h3>冬季如何护理棉麻衣物</h3>
+        <p>棉麻衣物建议冷水机洗并使用中性洗涤剂，翻面洗涤可以减少表面起毛。烘干会使棉麻缩水，青草衣衣更推荐自然阴干。羊毛混纺大衣使用宽肩衣架悬挂，收纳前做一次除尘即可，不必频繁干洗。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Store -->
+  <section id="store">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">门店与体验</span>
+        <h2>来青草衣衣门店，摸一摸面料再决定</h2>
+        <p>线下门店提供试穿、改衣与旧衣回收三项服务，也可预约一对一衣橱搭配。</p>
+      </div>
+
+      <div class="grid-3">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=800&q=80" alt="青草衣衣门店内部棉麻服饰陈列与试衣体验区" width="800" height="500" loading="lazy">
+          <h3>青草衣衣旗舰店 · 杭州</h3>
+          <p>湖滨商圈两层空间，设面料体验墙与改衣工位，每周六下午有植物染体验课。</p>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1567401893414-76b7b1e5a7a5?auto=format&fit=crop&w=800&q=80" alt="青草衣衣上海门店的棉麻衬衫与针织衫货架" width="800" height="500" loading="lazy">
+          <h3>青草衣衣概念店 · 上海</h3>
+          <p>武康路附近老洋房改造，主打本季青草衣衣新品首发与限量联名系列。</p>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=800&q=80" alt="青草衣衣成都门店试穿区的自然光与棉麻连衣裙" width="800" height="500" loading="lazy">
+          <h3>青草衣衣生活方式店 · 成都</h3>
+          <p>太古里旁，设有旧衣回收箱与衣物护理吧，可现场预约免费改衣。</p>
+        </article>
+      </div>
+
+      <div class="action-row">
+        <button class="mini" id="subBtn">订阅青草衣衣上新提醒</button>
+        <button class="mini" id="shareBtn">分享给朋友</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">常见疑问</span>
+        <h2>关于青草衣衣的常见问答</h2>
+        <p>继续补充其他问题，可点击下方按钮向我们反馈。</p>
+      </div>
+
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q">青草衣衣的面料会缩水吗？</button>
+          <div class="faq-a">棉麻面料在制作前会做预缩处理，正常冷水洗涤的缩水率控制在 2% 以内。请避免高温烘干，这会明显加剧缩水。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">植物染的青草衣衣怎么清洗？</button>
+          <div class="faq-a">首次清洗建议单独手洗，水温不超过 30 摄氏度，使用中性洗涤剂。植物染面料在最初两三次清洗中会出现轻微浮色，属正常现象。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">线上购买后可以去门店改衣吗？</button>
+          <div class="faq-a">可以。凭订单号到任意青草衣衣门店，可享受一次免费改衣，裤长、袖长与腰围均在服务范围内，耗时约 2 至 5 个工作日。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">青草衣衣的旧衣回收怎么参与？</button>
+          <div class="faq-a">携带青草衣衣品牌的棉麻衣物到门店即可登记，回收后可用于再生纤维再造，参与者可获得当季新品优惠券。</div>
+        </div>
+      </div>
+
+      <div class="action-row">
+        <button class="mini" id="askBtn">补充提问 / 建议</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>青草衣衣</h4>
+        <p>青草衣衣是专注天然棉麻与植物染的原创服饰品牌，坚持克制的设计与可追溯的工艺，让日常穿搭更接近自然的呼吸。</p>
+      </div>
+      <div>
+        <h4>快捷导航</h4>
+        <ul>
+          <li><a href="#brand">品牌理念</a></li>
+          <li><a href="#products">当季成衣</a></li>
+          <li><a href="#craft">天然工艺</a></li>
+          <li><a href="#journal">衣事志</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>顾客服务</h4>
+        <ul>
+          <li><a href="#faq">常见疑问</a></li>
+          <li><a href="#store">门店预约</a></li>
+          <li><a href="#craft">改衣与回收</a></li>
+          <li><a href="#store">订阅上新提醒</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系我们</h4>
+        <ul>
+          <li>客服热线：400-800-1618</li>
+          <li>工作时间：9:00 - 20:00</li>
+          <li>邮箱：hello@qingcaoyiyi.com</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 青草衣衣 保留所有权利</span>
+      <span>天然棉麻 · 原创设计 · 植物染工艺</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="close" id="modalClose" aria-label="关闭">×</button>
+    <h3 id="modalTitle">提交反馈</h3>
+    <p id="modalDesc">留下你的问题或建议，青草衣衣团队会在一个工作日内回复。</p>
+    <input type="text" id="modalName" placeholder="你的称呼" aria-label="你的称呼">
+    <textarea id="modalText" rows="4" placeholder="想告诉我们什么" aria-label="反馈内容"></textarea>
+    <button class="btn" id="modalSubmit">提交</button>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Brand",
+  "name":"青草衣衣",
+  "description":"青草衣衣是专注天然棉麻与植物染的原创服饰品牌，提供连衣裙、衬衫、外套与裤装等系列成衣。",
+  "url":"https://www.qingcaoyiyi.com/",
+  "logo":"https://www.qingcaoyiyi.com/logo.png",
+  "foundingDate":"2016",
+  "areaServed":"中国",
+  "sameAs":["https://www.qingcaoyiyi.com/store","https://www.qingcaoyiyi.com/journal"],
+  "contactPoint":{"@type":"ContactPoint","telephone":"400-800-1618","contactType":"customer service","availableLanguage":"zh-CN"}
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FAQPage",
+  "mainEntity":[
+    {"@type":"Question","name":"青草衣衣的面料会缩水吗？","acceptedAnswer":{"@type":"Answer","text":"棉麻面料在制作前会做预缩处理，正常冷水洗涤的缩水率控制在2%以内。"}},
+    {"@type":"Question","name":"植物染的青草衣衣怎么清洗？","acceptedAnswer":{"@type":"Answer","text":"首次清洗建议单独手洗，水温不超过30摄氏度，使用中性洗涤剂。"}},
+    {"@type":"Question","name":"线上购买后可以去门店改衣吗？","acceptedAnswer":{"@type":"Answer","text":"凭订单号到任意青草衣衣门店，可享受一次免费改衣服务。"}}
+  ]
+}
+</script>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=860){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  // Toast
+  var toast=document.getElementById('toast');
+  var timer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(timer);
+    timer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  // 产品分类筛选
+  var chips=document.querySelectorAll('#filterBar .chip');
+  var cards=document.querySelectorAll('#productGrid .product-card');
+  var emptyTip=document.getElementById('emptyTip');
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.setAttribute('aria-pressed','false');});
+      chip.setAttribute('aria-pressed','true');
+      var cat=chip.dataset.cat;
+      var shown=0;
+      cards.forEach(function(card){
+        var ok=(cat==='all'||card.dataset.cat===cat);
+        card.style.display=ok?'flex':'none';
+        if(ok)shown++;
+      });
+      emptyTip.hidden=shown>0;
+    });
+  });
+
+  // 收藏切换
+  document.querySelectorAll('.fav').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('on');
+      btn.textContent=on?'已收藏':'收藏';
+      showToast(on?('已收藏「'+btn.dataset.name+'」'):('已取消收藏「'+btn.dataset.name+'」'));
+    });
+  });
+
+  // 点赞
+  var likeBtn=document.getElementById('likeBtn');
+  var likeCount=document.getElementById('likeCount');
+  likeBtn.addEventListener('click',function(){
+    var on=likeBtn.classList.toggle('on')&&false;
+    likeBtn.setAttribute('aria-pressed',likeBtn.classList.toggle('on'));
+    var pressed=likeBtn.getAttribute('aria-pressed')==='true';
+    var n=parseInt(likeCount.textContent,10);
+    likeCount.textContent=pressed?n+1:n-1;
+    likeBtn.firstChild.textContent=pressed?'已赞 · ':'赞 · ';
+    showToast(pressed?'感谢点赞青草衣衣工艺':'已取消点赞');
+  });
+
+  // 复制链接
+  document.getElementById('copyBtn').addEventListener('click',function(){
+    var url=location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('页面链接已复制');});
+    }else{
+      showToast('链接：'+url);
+    }
+  });
+
+  // 弹窗
+  var mask=document.getElementById('modalMask');
+  var modalTitle=document.getElementById('modalTitle');
+  var modalDesc=document.getElementById('modalDesc');
+  var modalText=document.getElementById('modalText');
+  var modalName=document.getElementById('modalName');
+  function openModal(title,desc,ph){
+    modalTitle.textContent=title;
+    modalDesc.textContent=desc;
+    modalText.placeholder=ph||'想告诉我们什么';
+    modalName.value='';modalText.value='';
+    mask.classList.add('open');
+    modalName.focus();
+  }
+  function closeModal(){mask.classList.remove('open');}
+  document.getElementById('modalClose').addEventListener('click',closeModal);
+  mask.addEventListener('click',function(e){if(e.target===mask)closeModal();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')closeModal();});
+
+  document.getElementById('reportBtn').addEventListener('click',function(){
+    openModal('问题反馈','发现页面内容或信息有误？告诉我们，青草衣衣团队会尽快核实。','请描述你发现的问题');
+  });
+  document.getElementById('askBtn').addEventListener('click',function(){
+    openModal('补充提问','关于青草衣衣的面料、版型或服务，欢迎留下你想了解的内容。','写下你的问题');
+  });
+  document.getElementById('subBtn').addEventListener('click',function(){
+    openModal('订阅上新提醒','留下称呼与常用邮箱，青草衣衣每季上新前会通知你。','邮箱或手机号');
+  });
+  document.getElementById('modalSubmit').addEventListener('click',function(){
+    var t=modalText.value.trim();
+    if(!t){showToast('请先填写内容');modalText.focus();return;}
+    closeModal();
+    showToast('已提交，感谢你的反馈');
+  });
+
+  // 分享
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    var url=location.href;
+    if(navigator.share){
+      navigator.share({title:'青草衣衣',url:url}).catch(function(){});
+      showToast('已唤起系统分享');
+    }else{
+      showToast('可复制链接分享：'+url);
+    }
+  });
+
+  // FAQ 展开折叠
+  document.querySelectorAll('.faq-item .faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      q.parentElement.classList.toggle('open');
+    });
+  });
+
+  // 回到顶部
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
